@@ -1,0 +1,24 @@
+# Build output
+/target
+
+# Database files — don't commit local data
+*.db
+*.db-shm
+*.db-wal
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# sqlx offline cache — commit this if you want offline builds
+# .sqlx/

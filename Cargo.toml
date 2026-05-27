@@ -1,0 +1,18 @@
+[workspace]
+members = [
+    "crates/risk-core",
+    "crates/portfolio", "crates/market-data", "crates/risk", "crates/feed", "crates/runner", "crates/storage", "crates/api",
+]
+resolver = "2"
+
+# Optimisation profiles
+[profile.release]
+opt-level     = 3      # maximum optimisation
+lto           = true   # link-time optimisation — smaller, faster binary
+codegen-units = 1      # single codegen unit — better optimisation
+panic         = "abort" # smaller binary, no unwinding overhead
+strip         = true   # strip debug symbols from release binary
+
+[profile.dev]
+opt-level = 0
+debug     = true

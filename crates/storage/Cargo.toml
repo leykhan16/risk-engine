@@ -1,0 +1,15 @@
+[package]
+name = "storage"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+risk-core    = { path = "../risk-core" }
+portfolio    = { path = "../portfolio" }
+rust_decimal = { version = "1.35", features = ["serde"] }
+rust_decimal_macros = "1.35"
+serde        = { version = "1.0", features = ["derive"] }
+thiserror    = "1.0"
+tokio        = { version = "1.0", features = ["full"] }
+uuid         = { version = "1.6", features = ["v4", "serde"] }
+sqlx         = { version = "0.8", features = ["sqlite", "runtime-tokio"] }
