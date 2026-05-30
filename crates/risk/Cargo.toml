@@ -1,0 +1,13 @@
+[package]
+name = "risk"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+risk-core    = { path = "../risk-core" }
+market-data  = { path = "../market-data" }
+portfolio    = { path = "../portfolio" }
+rust_decimal = { version = "1.35", features = ["serde"] }
+rust_decimal_macros = "1.35"
+serde        = { version = "1.0", features = ["derive"] }
+thiserror    = "1.0"
